@@ -1,0 +1,32 @@
+# short
+@ crc32c
+crc -
+ = 00000000
+crc 00
+ = 527d5351
+crc 313233343536373839
+ = e3069283
+crc ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+ = 62a8ab43
+crc 0000000000000000000000000000000000000000000000000000000000000000
+ = 8a9136aa
+crc ~1:1
+ = 80ab5e8c
+crc ~2:2
+ = f1a0f12c
+crc ~3:3
+ = 6c5c42fb
+crc ~4:4
+ = f801db0d
+crc ~5:5
+ = ee0a6d67
+crc ~63:63
+ = 18cc3e49
+crc ~64:64
+ = 22a63af5
+crc ~65:65
+ = d810eb23
+crc ~1500:75
+ = 2f444c1c
+crc ~65537:82
+ = 03787e36

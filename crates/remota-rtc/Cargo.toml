@@ -1,0 +1,33 @@
+[package]
+name = "remota-rtc"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# Opens the protocol layers to the loopback client in tests/.
+internals = []
+
+[dependencies]
+remota-core.workspace = true
+parking_lot.workspace = true
+libc.workspace = true
+getrandom.workspace = true
+log.workspace = true
+aes = { version = "0.9", features = ["zeroize"] }
+crc32fast = "1.5"
+ctr = "0.10"
+dimpl = { version = "0.10", default-features = false, features = ["rust-crypto"] }
+hmac = { version = "0.13", features = ["zeroize"] }
+sha1 = { version = "0.11", default-features = false, features = ["zeroize"] }
+sha2 = { version = "0.11", default-features = false }
+zeroize = "1"
+
+[dev-dependencies]
+remota-rtc = { path = ".", features = ["internals"] }
+serde_json.workspace = true

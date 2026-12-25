@@ -1,0 +1,60 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+exclude = ["reference"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.101"
+license = "AGPL-3.0-only"
+publish = false
+
+[workspace.dependencies]
+remota-core = { path = "crates/remota-core" }
+remota-rtc = { path = "crates/remota-rtc" }
+remota-net = { path = "crates/remota-net" }
+remota-tailnet = { path = "crates/remota-tailnet" }
+remota-host = { path = "crates/remota-host" }
+remota-macos = { path = "crates/remota-macos" }
+remota-ui = { path = "crates/remota-ui" }
+serde_json = "1.0.157"
+libc = "0.2.192"
+parking_lot = "0.13"
+getrandom = "0.4"
+log = "0.4"
+objc2 = "0.6.5"
+block2 = "0.6.2"
+dispatch2 = "0.3.1"
+objc2-foundation = "0.3.2"
+objc2-app-kit = "0.3.2"
+objc2-core-foundation = "0.3.2"
+objc2-core-graphics = "0.3.2"
+objc2-core-media = "0.3.2"
+objc2-core-video = "0.3.2"
+objc2-video-toolbox = "0.3.2"
+objc2-audio-toolbox = "0.3.2"
+objc2-core-audio-types = "0.3.2"
+objc2-screen-capture-kit = "0.3.2"
+objc2-service-management = "0.3.2"
+objc2-application-services = "0.3.2"
+objc2-io-kit = "0.3.2"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+undocumented_unsafe_blocks = "warn"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+strip = "symbols"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+opt-level = 2
+debug = false

@@ -1,0 +1,36 @@
+[package]
+name = "remota-macos"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+remota-core.workspace = true
+remota-rtc.workspace = true
+serde_json.workspace = true
+libc.workspace = true
+parking_lot.workspace = true
+getrandom.workspace = true
+log.workspace = true
+objc2.workspace = true
+block2.workspace = true
+dispatch2.workspace = true
+objc2-foundation.workspace = true
+objc2-app-kit.workspace = true
+objc2-core-foundation.workspace = true
+objc2-core-graphics.workspace = true
+objc2-core-media.workspace = true
+objc2-core-video.workspace = true
+objc2-video-toolbox.workspace = true
+objc2-audio-toolbox.workspace = true
+objc2-core-audio-types.workspace = true
+objc2-screen-capture-kit.workspace = true
+objc2-service-management.workspace = true
+objc2-application-services.workspace = true
+objc2-io-kit.workspace = true
+unicode-segmentation = "1.14"
